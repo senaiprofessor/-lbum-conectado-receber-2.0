@@ -1,0 +1,129 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Space Grotesk", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+  
+  --color-soccer-dark: #070B19;
+  --color-soccer-navy: #0D1B2A;
+  --color-soccer-green-deep: #0D3E10;
+  --color-soccer-green: #1B5E20;
+  --color-soccer-green-light: #2E7D32;
+  --color-soccer-gold: #FFD700;
+  --color-soccer-gold-dark: #B8860B;
+  --color-soccer-gold-light: #FFE066;
+}
+
+/* Custom CSS utilities and keyframes */
+@layer utilities {
+  .bg-soccer-gradient {
+    background: radial-gradient(circle at 50% 0%, rgba(27, 94, 32, 0.45) 0%, rgba(13, 27, 42, 0.95) 70%, rgba(7, 11, 25, 1) 100%);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+.shimmer-gold {
+  background: linear-gradient(
+    90deg,
+    rgba(255, 215, 0, 0.1) 25%,
+    rgba(255, 224, 102, 0.6) 37%,
+    rgba(255, 215, 0, 0.1) 63%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite linear;
+}
+
+.shimmer-button {
+  background: linear-gradient(
+    90deg,
+    #B8860B 0%,
+    #FFD700 35%,
+    #FFE066 50%,
+    #FFD700 65%,
+    #B8860B 100%
+  );
+  background-size: 200% auto;
+  animation: shimmer-gold-btn 3s infinite linear;
+}
+
+@keyframes shimmer-gold-btn {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* 3D Flip transitions for the sticker reveal */
+.perspective-1000 {
+  perspective: 1000px;
+}
+
+.transform-style-3d {
+  transform-style: preserve-3d;
+}
+
+.backface-hidden {
+  backface-visibility: hidden;
+}
+
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-panel-gold {
+  background: rgba(255, 215, 0, 0.03);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 215, 0, 0.25);
+  box-shadow: 0 8px 32px 0 rgba(255, 215, 0, 0.05);
+}
+
+.glass-panel-green {
+  background: rgba(46, 125, 50, 0.04);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(74, 175, 80, 0.2);
+  box-shadow: 0 8px 32px 0 rgba(74, 175, 80, 0.05);
+}
+
+.glass-panel-blue {
+  background: rgba(13, 27, 42, 0.4);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+}
+
+.glass-input {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #ffffff;
+}
+
+.glass-input:focus {
+  border-color: rgba(255, 215, 0, 0.5);
+  box-shadow: 0 0 10px rgba(255, 215, 0, 0.1);
+  outline: none;
+}
+

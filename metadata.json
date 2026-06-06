@@ -1,0 +1,6 @@
+{
+  "name": "Álbum Conectado",
+  "description": "Plataforma de compra de figurinhas digitais com temática futebolística",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
